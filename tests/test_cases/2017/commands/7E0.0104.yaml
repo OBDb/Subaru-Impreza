@@ -27,10 +27,10 @@ test_cases:
     7E803410688
     7E80341047D
 - expected_values:
-    LOAD_PCT: 43.52941
+    LOAD_PCT: 29.80392
   response: |-
-    7E803410D05
-    7E80341046F
+    7E803410D00
+    7E80341044C
 - expected_values:
     LOAD_PCT: 52.54902
   response: |-
