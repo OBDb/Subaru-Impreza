@@ -26,6 +26,11 @@ test_cases:
     7E803410682
     7E804414300C4
 - expected_values:
+    LOAD_ABS: 27.05882
+  response: |-
+    7E803410D00
+    7E80441430045
+- expected_values:
     LOAD_ABS: 10.58824
   response: |-
     7E803410D34
