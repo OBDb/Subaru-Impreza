@@ -6,6 +6,11 @@ test_cases:
     7E803410442
     7E804410C1480
 - expected_values:
+    RPM: 1429.75
+  response: |-
+    7E8034104FF
+    7E804410C1657
+- expected_values:
     RPM: 2754.75
   response: |-
     7E8034104FF
