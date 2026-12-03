@@ -7,11 +7,11 @@ test_cases:
     IMPREZA_TP_RR: null
   response: 75B0762102200000000
 - expected_values:
-    IMPREZA_TP_FL: 26.6
-    IMPREZA_TP_FR: 26.4
-    IMPREZA_TP_RL: 26.6
-    IMPREZA_TP_RR: 26
-  response: 75B0762102285848285
+    IMPREZA_TP_FL: 26.4
+    IMPREZA_TP_FR: 28.4
+    IMPREZA_TP_RL: 26
+    IMPREZA_TP_RR: 25.6
+  response: 75B07621022848E8082
 - expected_values:
     IMPREZA_TP_FL: 27
     IMPREZA_TP_FR: 26.2
