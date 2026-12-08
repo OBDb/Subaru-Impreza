@@ -1,0 +1,68 @@
+command_id: 7E0.7E8.221233
+test_cases:
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E803410497
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E8034104FF
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E803410685
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 100
+  response: |-
+    7E8044110018A
+    7E804621233FF
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E80441100284
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E80441430026
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 100
+  response: |-
+    7E80441446ECB
+    7E804621233FF
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E8046210A322
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E8046210EC33
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: '7E80462123300'
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E80462123300
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 100
+  response: 7E804621233FF
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E8056212890194
+    7E80462123300
+- expected_values:
+    IMPREZA_BRAKE_PRESSED: 0
+  response: |-
+    7E80562128C0000
+    7E80462123300
