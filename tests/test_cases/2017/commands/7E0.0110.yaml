@@ -64,10 +64,10 @@ test_cases:
     7E80441317E58
     7E804411000FF
 - expected_values:
-    MAF: 25.99
+    MAF: 31.27
   response: |-
-    7E80441319540
-    7E80441100A27
+    7E804414300BA
+    7E80441100C37
 - expected_values:
     MAF: 5.11
   response: |-
