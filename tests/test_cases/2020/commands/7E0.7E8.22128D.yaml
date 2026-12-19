@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     IMPREZA_ELEC_LOAD_FEEDBACK: 0
   response: 7E80562128D0012
+- expected_values:
+    IMPREZA_ELEC_LOAD_FEEDBACK: 0
+  response: 7E80562128D0019
