@@ -44,10 +44,10 @@ test_cases:
     7E803410680
     7E8044131AA71
 - expected_values:
-    CLR_DIST: 38958
+    CLR_DIST: 44212
   response: |-
-    7E803410D41
-    7E8044131982E
+    7E803410F32
+    7E8044131ACB4
 - expected_values:
     CLR_DIST: 40330
   response: |-
