@@ -37,6 +37,11 @@ test_cases:
     7E804410C10BD
     7E803410D2A
 - expected_values:
+    VSS: 4
+  response: |-
+    7E804410C12E5
+    7E803410D04
+- expected_values:
     VSS: 0
   response: |-
     7E8044110004B
