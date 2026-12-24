@@ -104,8 +104,8 @@ test_cases:
     IMPREZA_ODO: 52600
   response: 7E8056210E566BC
 - expected_values:
-    IMPREZA_ODO: 54784
-  response: 7E8056210E56B00
+    IMPREZA_ODO: 58292
+  response: 7E8056210E571DA
 - expected_values:
     IMPREZA_ODO: null
   response: 7E8056210E5FFFF
