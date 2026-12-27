@@ -20,6 +20,14 @@ test_cases:
   response: 75B0762102287837F81
 - expected_values:
     IMPREZA_TP_FL: 35.6
+    IMPREZA_TP_FR: 35.2
+    IMPREZA_TP_RL: 35.2
+    IMPREZA_TP_RR: 35.2
+  response: |-
+    75B07621022B2B0B0B0
+    75B027E00
+- expected_values:
+    IMPREZA_TP_FL: 35.6
     IMPREZA_TP_FR: 41.2
     IMPREZA_TP_RL: 35.6
     IMPREZA_TP_RR: 34.4
