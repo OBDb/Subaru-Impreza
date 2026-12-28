@@ -47,6 +47,11 @@ test_cases:
     7E803410D39
     7E8056210E56025
 - expected_values:
+    IMPREZA_ODO: 58466
+  response: |-
+    7E803410F34
+    7E8056210E57231
+- expected_values:
     IMPREZA_ODO: 54706
   response: |-
     7E804410C0CCD
@@ -81,6 +86,11 @@ test_cases:
   response: |-
     7E80441430000
     7E8056210E5682B
+- expected_values:
+    IMPREZA_ODO: 58464
+  response: |-
+    7E8044143003A
+    7E8056210E57230
 - expected_values:
     IMPREZA_ODO: 54474
   response: |-
