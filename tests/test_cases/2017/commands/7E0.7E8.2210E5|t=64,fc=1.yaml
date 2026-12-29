@@ -11,15 +11,15 @@ test_cases:
     7E803410435
     7E8056210E55FBA
 - expected_values:
-    IMPREZA_ODO: 58358
+    IMPREZA_ODO: 58652
   response: |-
-    7E803410491
-    7E8056210E571FB
+    7E803410459
+    7E8056210E5728E
 - expected_values:
-    IMPREZA_ODO: 53828
+    IMPREZA_ODO: 58612
   response: |-
-    7E8034104D1
-    7E8056210E56922
+    7E8034104EA
+    7E8056210E5727A
 - expected_values:
     IMPREZA_ODO: 51454
   response: |-
