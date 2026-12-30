@@ -5,9 +5,9 @@ test_cases:
     VFUEL_RATE: 0
   response: 7E806419D00000000
 - expected_values:
-    FUEL_RATE_ALT: 4.24
-    VFUEL_RATE: 4.24
-  response: 7E806419D00D400D4
+    FUEL_RATE_ALT: 4.5
+    VFUEL_RATE: 4.5
+  response: 7E806419D00E100E1
 - expected_values:
     FUEL_RATE_ALT: 5.42
     VFUEL_RATE: 5.42
